@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="frontend_page"
+=======
+        android:label="privacycenter_page"
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

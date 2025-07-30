@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # frontend_page
+=======
+# privacycenter_page
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
 
 A new Flutter project.
 

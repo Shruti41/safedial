@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 
+<<<<<<< HEAD
 //import 'features/permission/permission_popup_step1';
 import 'features/about/about_page.dart';
 import 'features/help/help_page.dart';
+=======
+import 'privacy_center_page.dart';
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
 
 void main() {
   runApp(const SafeDialApp());
@@ -15,6 +19,7 @@ class SafeDialApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'SafeDial',
+<<<<<<< HEAD
       debugShowCheckedModeBanner: false,
       theme: ThemeData.light(useMaterial3: true),
       darkTheme: ThemeData.dark(useMaterial3: true),
@@ -59,6 +64,21 @@ class HomePage extends StatelessWidget {
           Navigator.push(context, MaterialPageRoute(builder: (_) => page));
         },
       ),
+=======
+      theme: ThemeData(
+        useMaterial3: true,
+        brightness: Brightness.light,
+        colorSchemeSeed: Colors.blue,
+      ),
+      darkTheme: ThemeData(
+        useMaterial3: true,
+        brightness: Brightness.dark,
+        colorSchemeSeed: Colors.blue,
+      ),
+      themeMode: ThemeMode.system,
+      debugShowCheckedModeBanner: false,
+      home: const PrivacyCenterPage(),
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
     );
   }
 }

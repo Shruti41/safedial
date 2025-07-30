@@ -3,7 +3,10 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+<<<<<<< HEAD
   url_launcher_linux
+=======
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

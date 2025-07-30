@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "frontend_page" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "frontend_page" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "frontend_page.exe" "\0"
             VALUE "ProductName", "frontend_page" "\0"
+=======
+            VALUE "FileDescription", "privacycenter_page" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "privacycenter_page" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "privacycenter_page.exe" "\0"
+            VALUE "ProductName", "privacycenter_page" "\0"
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "frontend_page",
     "short_name": "frontend_page",
+=======
+    "name": "privacycenter_page",
+    "short_name": "privacycenter_page",
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -6,9 +6,15 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.frontend_page"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
+=======
+    namespace = "com.example.privacycenter_page"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -21,13 +27,23 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+<<<<<<< HEAD
         applicationId = "com.example.frontend_page"
+=======
+        applicationId = "com.example.privacycenter_page"
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+<<<<<<< HEAD
+=======
+
+        resConfigs("en")
+
+>>>>>>> e251312 (Add Privacy Center page to safedial branch)
     }
 
     buildTypes {
